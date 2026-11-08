@@ -6,7 +6,9 @@ export const SITE_TITLE =
 export const SITE_DESCRIPTION =
   "Kevin Liu's original interactive portfolio is PortfolioMon Showdown: a Pokemon-inspired battle game where fifty-four shipped projects become playable fighters with unique types, stats, moves, images, and animations.";
 
-export const OG_IMAGE = `${SITE_URL}/images/kevin_powerlifting_bw.png`;
+export const OG_IMAGE = `${SITE_URL}/images/share-card.jpg`;
+export const OG_IMAGE_ALT =
+  "PortfolioMon Showdown battle screen: Claude of Tanks faces Katagami";
 
 // Name variants, misspellings, and phonetic near-misses people actually search
 const NAME_VARIANTS = [

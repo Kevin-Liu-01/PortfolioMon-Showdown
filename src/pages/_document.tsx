@@ -6,6 +6,7 @@ import {
   SITE_TITLE,
   SITE_DESCRIPTION,
   OG_IMAGE,
+  OG_IMAGE_ALT,
   KEYWORDS,
 } from "../constants/site";
 
@@ -105,13 +106,10 @@ export default function Document() {
         <meta property="og:description" content={SITE_DESCRIPTION} />
         <meta property="og:image" content={OG_IMAGE} />
         <meta property="og:image:secure_url" content={OG_IMAGE} />
-        <meta property="og:image:type" content="image/png" />
-        <meta property="og:image:width" content="682" />
-        <meta property="og:image:height" content="1024" />
-        <meta
-          property="og:image:alt"
-          content="Kevin Liu — engineer, designer, and builder"
-        />
+        <meta property="og:image:type" content="image/jpeg" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content={OG_IMAGE_ALT} />
         <meta
           property="og:site_name"
           content="Kevin Liu — Developer Portfolio"
@@ -152,10 +150,7 @@ export default function Document() {
         <meta name="twitter:title" content={SITE_TITLE} />
         <meta name="twitter:description" content={SITE_DESCRIPTION} />
         <meta name="twitter:image" content={OG_IMAGE} />
-        <meta
-          name="twitter:image:alt"
-          content="Kevin Liu — engineer, designer, and builder"
-        />
+        <meta name="twitter:image:alt" content={OG_IMAGE_ALT} />
 
         {/* Favicons & Icons */}
         <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
