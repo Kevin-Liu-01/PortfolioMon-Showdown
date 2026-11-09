@@ -863,16 +863,17 @@ export function buildSchemaGraph(
   siteUrl: string,
   title: string,
   description: string,
-  imageUrl: string
+  imageUrl: string,
+  personImageUrl: string
 ) {
   return {
     "@context": "https://schema.org",
     "@graph": [
-      buildPersonNode(siteUrl, imageUrl),
+      buildPersonNode(siteUrl, personImageUrl),
       buildWebSiteNode(siteUrl, description),
       buildWebPageNode(siteUrl, title, description, imageUrl),
       buildSoftwareAppNode(siteUrl),
-      buildProfilePageNode(siteUrl, imageUrl),
+      buildProfilePageNode(siteUrl, personImageUrl),
       buildProjectListNode(siteUrl),
       buildBreadcrumbNode(siteUrl),
       buildFAQNode(),

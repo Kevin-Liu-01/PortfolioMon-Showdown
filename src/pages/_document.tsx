@@ -7,6 +7,7 @@ import {
   SITE_DESCRIPTION,
   OG_IMAGE,
   OG_IMAGE_ALT,
+  PERSON_IMAGE,
   KEYWORDS,
 } from "../constants/site";
 
@@ -211,7 +212,13 @@ export default function Document() {
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify(
-              buildSchemaGraph(SITE_URL, SITE_TITLE, SITE_DESCRIPTION, OG_IMAGE)
+              buildSchemaGraph(
+                SITE_URL,
+                SITE_TITLE,
+                SITE_DESCRIPTION,
+                OG_IMAGE,
+                PERSON_IMAGE
+              )
             ),
           }}
         />
