@@ -693,7 +693,7 @@ export const portfolioMonData: PortfolioMon[] = [
   {
     id: 6,
     name: "Birthdayland",
-    url: "https://birthdayland.kevinliu.studio/",
+    url: "https://bday.land/",
     github: HIDDEN_PROJECT_GITHUB,
     favorite: true,
     description:
