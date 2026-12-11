@@ -53,7 +53,7 @@
     {
       "id": 6,
       "name": "Birthdayland",
-      "sourceUrl": "https://birthdayland.kevinliu.studio/",
+      "sourceUrl": "https://bday.land/",
       "output": "public/images/birthdayland.png",
       "waitMs": 6000
     },

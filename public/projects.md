@@ -60,7 +60,7 @@ Animated companions for coding agents, with a browsable character library, inter
 
 ## Birthdayland
 
-Project URL: https://birthdayland.kevinliu.studio/
+Project URL: https://bday.land/
 
 Skills: Next.js, React Three Fiber, Three.js, 3D Worlds, Creative Development
 
